@@ -12,7 +12,7 @@ let { ActionRegistryJS, CastingEnvironmentComponentJS: CastEnvJS } = HexJS
 
 ActionRegistryJS.of(
     HexPattern.fromAnglesUnchecked('wqwqwqwawewewewewewdwqqaeaaeq', HexDir.WEST),
-    'i_see_all',
+    'yc:i_see_all',
     1,
 ).setOperate(ctx => {
     // we don't care, just make everything in range
