@@ -1,0 +1,6 @@
+- [`ActionJS`](./ActionJS): basis for all executables
+- [`ActionRegistryJS`](./ActionRegistryJS): registering certain patterns with actions
+- [`SpecialHandlerJS`](./SpecialHandlerJS): taking an arbitrary pattern and retrieving its meanings
+- [`IotaJS`](./IotaJS): highly customizable iota types
+- [`ArgsJS`](./ArgsJS): basically a forwarder for various built-in Kotlin extension functions
+- [`CastingEnvironmentComponentJS`](./CastingEnvironmentComponentJS): vanilla but in JS, with more convenient Key creation
