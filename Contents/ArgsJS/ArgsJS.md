@@ -5,6 +5,8 @@ basically a forwarder for various built-in Kotlin extension functions
 
 # Examples
 
+<details open>
+
 ```js
 let { ActionJS, ArgsJS } = HexJS
 
@@ -25,3 +27,4 @@ let action2 = new ActionJS().setOperateArgsSplit(2, (args, env/*, ...*/) => {
     let aNumber = args.double(1) // data.getDouble(1)
 })
 ```
+</details>

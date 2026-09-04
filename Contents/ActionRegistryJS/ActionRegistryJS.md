@@ -7,6 +7,8 @@ registering certain patterns with actions
 
 # Examples
 
+<details open>
+
 ```js
 let { ActionJS, ActionRegistryJS } = HexJS
 let { HexPattern } = HexJS.APIFlat
@@ -32,3 +34,4 @@ let registrySugar1 = ActionRegistryJS.of(
         // and these methods pipe between themselves, too
     })
 ```
+</details>

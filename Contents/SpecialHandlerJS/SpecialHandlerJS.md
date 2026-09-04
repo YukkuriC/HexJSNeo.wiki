@@ -10,6 +10,8 @@ taking an arbitrary pattern and retrieving its meanings
 
 ## 1. a normal special handler structure
 
+<details open>
+
 ```js
 // with or without `JS` both are fine
 let { ActionJS, SpecialHandler } = HexJS
@@ -27,12 +29,15 @@ let testSeqFetcher = new SpecialHandler('yc:test_special_0', (pat, env) => {
     )
 })
 ```
+</details>
 
 ## 2. a SPECIAL special handler: registry catcher
 
 this example takes inner data from inside the mod, and try to match the given pattern again, to hit those created too late to catch up with official action registry
 
 _NOTE: mod still under development, and inner structure might change_
+
+<details open>
 
 ```js
 // runs after all normal & great pattern actions consumed
@@ -46,3 +51,4 @@ let fallbackMatcher = new SpecialHandler('hexjsneo:fallback', (pat, env) => {
     // TODO great pattern hot match
 })
 ```
+</details>

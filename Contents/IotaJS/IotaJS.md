@@ -6,6 +6,8 @@ highly customizable iota types
 
 # Example
 
+<details open>
+
 ```js
 let { IotaJS } = HexJS
 
@@ -53,3 +55,4 @@ let potionIotaCreater = ActionRegistryJS.of(
     ]
 })
 ```
+</details>

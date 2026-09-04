@@ -7,6 +7,8 @@ vanilla but in JS, with more convenient Key creation
 
 a simple example of pattern, making the cast access all positions regardlessly
 
+<details open>
+
 ```js
 let { ActionRegistryJS, CastingEnvironmentComponentJS: CastEnvJS } = HexJS
 
@@ -19,3 +21,4 @@ ActionRegistryJS.of(
     ctx.addExtension(new CastEnvJS.IsVecInRange('i_see_all', () => true))
 })
 ```
+</details>

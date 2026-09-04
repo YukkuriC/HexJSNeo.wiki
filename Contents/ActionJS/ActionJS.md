@@ -15,6 +15,8 @@ basis for all executables
 
 # Examples
 
+<details open>
+
 ```js
 let { ActionJS } = HexJS
 let {
@@ -23,8 +25,11 @@ let {
 
 let action = new ActionJS()
 ```
+</details>
 
 ## 1. basic method setter pair
+
+<details open>
 
 ```js
 let { ActionJS } = HexJS
@@ -87,8 +92,11 @@ action.setOperateInParens((env, image, cont, myIota) => {
     ]
 })
 ```
+</details>
 
 ## 2. operate setter variants
+
+<details open>
 
 ```js
 action.setOperateMutableStack((stack, env, image, cont) => {
@@ -98,8 +106,11 @@ action.setOperateArgsSplit(argsCount, (args, env, image, cont) => {
     // splits an ArgsJS object of given argument counts
 })
 ```
+</details>
 
 ## 3. misc functions
+
+<details open>
 
 ```js
 action.mediaCost = 114514 // set to > 0 results in an additional `OperatorSideEffect.ConsumeMedia` during operates outside parens
@@ -110,11 +121,14 @@ action.preCheckMedia(env, num) // mishaps if CastEnv media < given num
 let action2 = new ActionJS(funOperate)
 let action3 = new ActionJS(funOperate, funOperateInParens)
 ```
+</details>
 
 ## 4. NO SpellAction support
 
 because there's no difference between the effort preparing the full `SpellAction` logic, and that preparing the very `SpellAction$Result`.  
 As an exchange, here's an example of creating an alternative pattern action who does everything a `SpellAction` does.
+
+<details open>
 
 ```js
 ActionRegistryJS.of(
@@ -150,6 +164,7 @@ ActionRegistryJS.of(
     return ret
 })
 ```
+</details>
 
 yes, everything about a `SpellAction` is the procedure of:
 
