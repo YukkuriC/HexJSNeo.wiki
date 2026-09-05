@@ -10,3 +10,4 @@ Pages:
 - [`HexJS`](./HexJS)
 - [`Hot-swap-everything`](./Hot-swap-everything)
 - [`ProbeJS-support`](./ProbeJS-support)
+- [`Great-pattern-tags`](./Great-pattern-tags)
