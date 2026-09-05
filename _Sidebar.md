@@ -16,3 +16,5 @@
 - [ProbeJS-support](./ProbeJS-support)
 
 > [_Home_](./Home)
+
+![logo](https://github.com/YukkuriC/HexJSNeo/blob/1.21/doc/icon.png?raw=true)
