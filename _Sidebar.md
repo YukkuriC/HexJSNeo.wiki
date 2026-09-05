@@ -6,11 +6,13 @@
 - [IotaJS](./IotaJS)
 - [ArgsJS](./ArgsJS)
 - [CastingEnvironmentComponentJS](./CastingEnvironmentComponentJS)
+- [MishapJS](./MishapJS)
 
 # Features
 
 - [HexJS](./HexJS)
 - [Hot-swap-everything](./Hot-swap-everything)
+- [Great-pattern-tags](./Great-pattern-tags)
 - [ProbeJS-support](./ProbeJS-support)
 
 > [_Home_](./Home)
