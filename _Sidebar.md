@@ -7,4 +7,10 @@
 - [ArgsJS](./ArgsJS)
 - [CastingEnvironmentComponentJS](./CastingEnvironmentComponentJS)
 
+# Features
+
+- [`HexJS`](./HexJS)
+- [`Hot-swap-everything`](./Hot-swap-everything)
+- [`ProbeJS-support`](./ProbeJS-support)
+
 > [_Home_](./Home)
