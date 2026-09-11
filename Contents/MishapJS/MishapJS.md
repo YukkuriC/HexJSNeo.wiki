@@ -26,7 +26,7 @@ this.MishapSus = MishapSus
 // a familiar action throwing this new mishap
 // pattern credit: HexTweaks
 let actionSus = ActionRegistry.of(
-    HexPattern.fromAnglesUnchecked('dewdeqwwedaqedwadweqewwd', 'west'),
+    HexPattern.fromAngleString('dewdeqwwedaqedwadweqewwd', 'west', false),
     'yc:sus',
     true,
 ).setOperate(() => MishapSus.create())

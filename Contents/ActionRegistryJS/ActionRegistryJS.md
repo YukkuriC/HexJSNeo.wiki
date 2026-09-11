@@ -16,7 +16,7 @@ let { HexPattern } = HexJS.APIFlat
 // the way of least sugar
 let action = new ActionJS()
 /* omitted code preparing it */
-let pattern = HexPattern.fromAnglesUnchecked('deaqqwww', 'south_east')
+let pattern = HexPattern.fromAngleString('deaqqwww', 'south_east', false)
 let registrySugar0 = new ActionRegistryJS(pattern, 'some_namespace:some_id', action, false) // last bool for "isGreat"
 
 // the way of more sugar

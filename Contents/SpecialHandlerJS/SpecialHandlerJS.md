@@ -43,7 +43,7 @@ _NOTE: mod still under development, and inner structure might change_
 // runs after all normal & great pattern actions consumed
 let fallbackMatcher = new SpecialHandler('hexjsneo:fallback', (pat, env) => {
     let { MAP_NORMAL, MAP_GREAT } = HexJS.ActionRegistry.Companion
-    let sig = pat.anglesSignature()
+    let sig = pat.signature.toAnglesString()
     if (MAP_NORMAL.containsKey(sig)) {
         let reg = MAP_NORMAL.get(sig)
         return SpecialHandler.create(reg.action, String(reg.id))

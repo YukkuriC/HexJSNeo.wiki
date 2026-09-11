@@ -132,7 +132,7 @@ As an exchange, here's an example of creating an alternative pattern action who 
 
 ```js
 ActionRegistryJS.of(
-    HexPattern.fromAnglesUnchecked('assassass', 'WEST'),
+    HexPattern.fromAngleString('assassass', 'WEST', false),
     'hexjsneo:spell_action_alternative',
 ).setOperateMutableStack((stack, env) => {
     let takeANum = new Args(stack, 1).double(0)

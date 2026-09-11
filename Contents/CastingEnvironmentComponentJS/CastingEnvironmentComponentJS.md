@@ -13,7 +13,7 @@ a simple example of pattern, making the cast access all positions regardlessly
 let { ActionRegistryJS, CastingEnvironmentComponentJS: CastEnvJS } = HexJS
 
 ActionRegistryJS.of(
-    HexPattern.fromAnglesUnchecked('wqwqwqwawewewewewewdwqqaeaaeq', HexDir.WEST),
+    HexPattern.fromAngleString('wqwqwqwawewewewewewdwqqaeaaeq', HexDir.WEST, false),
     'yc:i_see_all',
     1,
 ).setOperate(ctx => {

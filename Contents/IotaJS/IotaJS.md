@@ -42,7 +42,7 @@ this.PotionIota = IotaJS.type('yc:potion')
 // and the action using this custom iota type
 let potionIotaCreater = ActionRegistryJS.of(
     'yc:give_me_potion',
-    HexPattern.fromAnglesUnchecked('deesaaqws', 'EAST'),
+    HexPattern.fromAngleString('deesaaqws', 'EAST', false),
 ).setOperate(env => {
     // taking the type declared above, passed through shared script scope
     let { PotionIota } = this
