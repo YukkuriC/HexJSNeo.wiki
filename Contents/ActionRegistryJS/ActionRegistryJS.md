@@ -2,6 +2,7 @@ registering certain patterns with actions
 
 - = Registry ID + Pattern prototype + inner `ActionJS` + Great-pattern marker (default false)
 - weak-typed constructor `ActionRegistryJS.of(...)`: args in any order among pattern / id (string or `ResourceLocation`) / action / isGreat, missing ones auto-filled (id from pattern signature, fresh `ActionJS`, `false`); only the pattern is required
+    - string args matching `[direction,]angleString` (e.g. `'WEST,assassass'`, direction optional & case-insensitive, default `east`) are patterns regardless of position; other strings are ids
 - transparent proxy of inner `ActionJS`: operate setters (`setOperate` & variants), `mediaCost` and `preCheckMedia` are callable directly on the registry object
 - great spells are auto-tagged with per-world / enlightenment tags
 
@@ -33,5 +34,11 @@ let registrySugar1 = ActionRegistryJS.of(
     .setOperateInParens((env, image, cont, thisIota) => {
         // and these methods pipe between themselves, too
     })
+
+// string as pattern + auto-gen registry ID
+let registrySugar2 = ActionRegistryJS.of(
+    'WEST,assassass', // shortcut for pattern constructor
+    // generated ID using pattern angles signature: hexjsneo:assassass
+)
 ```
 </details>
