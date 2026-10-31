@@ -7,6 +7,7 @@
 - [ArgsJS](./ArgsJS)
 - [CastingEnvironmentComponentJS](./CastingEnvironmentComponentJS)
 - [MishapJS](./MishapJS)
+- [ArithmeticJS](./ArithmeticJS)
 
 # Features
 

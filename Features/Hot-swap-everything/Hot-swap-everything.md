@@ -1,5 +1,5 @@
 - everything, simple as `/kjs reload startup-scripts`
 - how: JS contents live inside mutable boxes / entries registered in vanilla registries; on reload, new instances swap the inner reference in-place, so every existing reference (even saved iotas) picks up new behaviors instantly
-- covers: [ActionRegistryJS](./ActionRegistryJS) (entry action & prototype replaced in-place), [SpecialHandlerJS](./SpecialHandlerJS), [IotaJS](./IotaJS)
+- covers: [ActionRegistryJS](./ActionRegistryJS) (entry action & prototype replaced in-place), [SpecialHandlerJS](./SpecialHandlerJS), [IotaJS](./IotaJS), [ArithmeticJS](./ArithmeticJS) (including its operators)
 - not for those haven't created on startup, but it's possible to match later-created pattern actions using [a special handler](./SpecialHandlerJS#2-a-special-special-handler-registry-catcher) :3
 - as for [CastingEnvironmentComponentJS](./CastingEnvironmentComponentJS) and [MishapJS](./MishapJS), they're born temporary, just always use the newest ones and everything is fine :3

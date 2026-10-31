@@ -5,3 +5,4 @@
 - [ArgsJS](./ArgsJS): basically a forwarder for various built-in Kotlin extension functions
 - [CastingEnvironmentComponentJS](./CastingEnvironmentComponentJS): vanilla but in JS, with more convenient Key creation
 - [MishapJS](./MishapJS): highly customizable mishap types
+- [ArithmeticJS](./ArithmeticJS): custom arithmetic holders and their pattern operators
